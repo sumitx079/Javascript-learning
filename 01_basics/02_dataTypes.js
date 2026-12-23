@@ -20,7 +20,7 @@ let age = 20;
 
 //* Bigint
 
-let x = 123423423235235235235233521n;
+let bigNumber = 123423423235235235235233521n;
 let y = BigInt("3423423423223333333354444442")
 // console.log(x)
 // console.log(y)
@@ -42,8 +42,10 @@ let temperature = null
 
 //* Symbol
 
-// const id1 = Symbol()
-// const id2 = Symbol()
+const id1 = Symbol('123')
+const id2 = Symbol('123')
+
+// console.log(id1 === id2) // false
 
 
 //? Refrence Datatypes:-
@@ -72,3 +74,7 @@ const greet = function () {
 // greet()
 
 
+console.log(typeof bigNumber)
+console.log(typeof temperature) // null typeof --> object
+
+console.log(typeof greet) // function
